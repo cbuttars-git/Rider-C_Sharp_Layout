@@ -2,7 +2,6 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "0001 Solution Resources", "0001 Solution Resources", "{4BB07252-C841-4E51-8538-60E5D125E28F}"
 	ProjectSection(SolutionItems) = preProject
-		.junie\guidelines.md = .junie\guidelines.md
 		.gitignore = .gitignore
 	EndProjectSection
 EndProject

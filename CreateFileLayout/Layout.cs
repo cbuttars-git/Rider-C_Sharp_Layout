@@ -8,9 +8,6 @@ public record Layout(
     [JsonProperty("template_replace_value")] 
     string TemplateReplaceValue,
     
-    [JsonProperty("output")] 
-    string Output,
-    
     [JsonProperty("layout_file_location")]
     string LayoutFileLocation,
     
