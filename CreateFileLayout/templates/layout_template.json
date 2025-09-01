@@ -1,0 +1,80 @@
+{
+  "template": "templates/template.xml",
+  "template_replace_value": "<!-- TypePattern Goes Here -->",
+  "output": "The Output location goes here. Can't be empty",
+  "layout_file_location": "Where the layout files are located. Can be empty",
+  "file_layout": [
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0010_public_constant.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0020_protected_constant.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0030_protected_internal_constant.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0040_internal_constant.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0050_private_protected_constant.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0060_private_constant.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name": "0070_public_field.xml"
+    },
+    {
+      "ignore_these_strings": [
+        "<Patterns xmlns=\"urn:schemas-jetbrains-com:member-reordering-patterns\">",
+        "<TypePattern>",
+        "</TypePattern>",
+        "</Patterns>"
+      ],
+      "file_name":    "0080_protected_field.xml"
+    } 
+  ]
+}

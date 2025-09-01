@@ -1,0 +1,7 @@
+<Patterns xmlns="urn:schemas-jetbrains-com:member-reordering-patterns">
+  <TypePattern DisplayName="Default Pattern" Priority="1" RemoveRegions="All">
+    
+  <!-- TypePattern Goes Here -->
+    
+  </TypePattern>
+</Patterns>

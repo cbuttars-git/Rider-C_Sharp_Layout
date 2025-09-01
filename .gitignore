@@ -416,3 +416,10 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# This Solution
+*.idea
+*.junie
+*output
+layout.json
+**/layoutfiles**
