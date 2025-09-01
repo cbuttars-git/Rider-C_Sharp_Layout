@@ -2,9 +2,9 @@
 
 using System.Text;
 
-const string _LAYOUT_JSON = "templates/layout.json";
+const string _LAYOUT_JSON = "/home/chrisb/Development/cbuttars-git/Rider-C_Sharp_Layout/CreateFileLayout/templates/layout.json";
+
 var newFileLayoutBody = new StringBuilder();
-var newFileLayout = "";
 
 var templateConfiguration = JsonConvert.DeserializeObject<Layout>(await File.ReadAllTextAsync(_LAYOUT_JSON));
 
@@ -27,8 +27,10 @@ if(templateConfiguration?.FileLayout.Any() != true) return;
       newFileLayoutBody.AppendLine(tempFile.ToString());
     
   }
-  newFileLayout = templateFile.Replace(templateConfiguration.TemplateReplaceValue, newFileLayoutBody.ToString().Trim());
+  var newFileLayout = templateFile.Replace(templateConfiguration.TemplateReplaceValue, newFileLayoutBody.ToString().Trim());
   if(File.Exists(templateConfiguration.Output)) File.Delete(templateConfiguration.Output);
 
   await File.WriteAllTextAsync(templateConfiguration.Output, newFileLayout, Encoding.UTF8);
+
+Console.WriteLine(newFileLayout);
   
