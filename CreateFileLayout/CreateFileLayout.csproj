@@ -35,9 +35,6 @@
     <None Update="templates\template.xml">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
-    <None Remove="layoutfiles\**" />
-    <None Remove="output\**" />
-    <None Remove="templates\layout.json" />
   </ItemGroup>
 
   <ItemGroup>
@@ -46,13 +43,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Remove="layoutfiles\**" />
     <Compile Remove="output\**" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <EmbeddedResource Remove="layoutfiles\**" />
-    <EmbeddedResource Remove="output\**" />
+    <Compile Remove="layoutfiles\**" />
   </ItemGroup>
 
 </Project>
